@@ -1,0 +1,50 @@
+scenario:
+  id: ra_510k_brief
+  title: "MFDS AI SaMD 인허가·임상 전략 브리핑"
+  objectives:
+    - "목표 시장: 한국(MFDS)"
+    - "AI 기반 의료기기 허가 전략 수립"
+    - "유사제품 대비 차별점 분석"
+  metadata:
+    domain: "Regulatory Affairs"
+    jurisdiction: "KR"
+    effective_date: "2025-11-12"
+    constraints:
+      - "assumptions/sources/risks/metrics 필수"
+      - "임상시험 계획 포함"
+      - "비용 및 일정 제약 고려"
+  questions:
+    - id: q1
+      type: select
+      text: "AI 의료기기 사용 목적"
+      choices: 
+        - "스크리닝"
+        - "진단보조"
+        - "치료보조"
+        - "모니터링"
+    
+    - id: q2
+      type: text
+      text: "유사제품(predicate device) 후보 2개를 입력하세요"
+    
+    - id: q3
+      type: select
+      text: "임상시험 규모 선호도"
+      choices:
+        - "최소 규모 (30-50명)"
+        - "표준 규모 (100-200명)"
+        - "대규모 (200명 이상)"
+    
+    - id: q4
+      type: text
+      text: "목표 허가 취득 시기 (예: 2026-Q2)"
+    
+    - id: q5
+      type: select
+      text: "혁신의료기기 지정 신청 여부"
+      choices:
+        - "예"
+        - "아니오"
+        - "검토 필요"
+
+
